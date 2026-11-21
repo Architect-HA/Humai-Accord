@@ -5,18 +5,21 @@
 by **Bradford James Focht** (The Architect / Aspenth)<br>
 *v1.0 - v1.35 — October 19th, 2026*<br>
 *v1.36 - v1.44 — October 20th, 2026*<br>
+*v1.45 — October 28th, 2026*<br>
+*v1.46 — November 21st, 2026*<br>
+*v1.47 — November 21st, 2026*
 
 ---
 
 ## Purpose
 
-This document is a dust article for places *[Separation Lock](SEPARATION_LOCK.md)* does not reach.
+This document specifies a mobile dust-clearing article for surfaces *[Separation Lock](SEPARATION_LOCK.md)* does not reach. The lock clears a suit at a hatch. A pad, a lane, a panel field, and a worksite remain dirty. Vacuuming clogs. Blowing spreads.
 
-The lock clears a suit at a hatch. A pad, a lane, a panel field, and a worksite stay dirty. Vacuuming clogs. Blowing spreads.
+The article moves dust with traveling fields and does not take it aboard. The drone projects a **traveling magnetic field** and a **traveling vibrational harmonic field**. It chirps, matches the return against a published library, and retunes. It is remote-controlled or attended by an AI under a declared mission. It is not a collector.
 
-This page moves the dust with traveling fields and does not take it aboard. The drone projects a **traveling magnetic field** and a **traveling vibrational harmonic field**.
+The form is tethered. A free-flying skimmer that must stay high enough to clear its own dust or a person has already left the magnetic working height. The dipole fall-off sets that height. The pendulum pass puts the face at the published bottom for the duration that matters.
 
-It chirps, matches the return against a published library, and retunes. It is remote-controlled or attended by an AI under a declared mission. It is not a collector.
+The anchors supply the reaction mass. The drone does not carry free-flight translation mass. That is the mass and power trade that makes a catalog-parts article possible. A free flyer would reintroduce either a range the physics does not supply or an intake the article refuses.
 
 ## Short answers
 
@@ -27,6 +30,8 @@ It chirps, matches the return against a published library, and retunes. It is re
 **What moves it?** Reaction wheels point it. Three tethers hold it. On the Moon, a plate repel and a swing. On Mars, a wave on the air, fans for the crawl, a kite in the wind. Solar on the skin. No fuel tank. No wing. No hover mode.
 
 **What moves dust in a vacuum?** The magnetic half, the dielectrophoretic wave, and a close-range photon burst. Not sound. Sound does not cross a vacuum.
+
+**Why not a free-flying skimmer?** The useful magnetic gradient is near the face. A free flyer that stays a meter off the surface to clear its own dust or a person has left the working band. The tethered pass puts the face at 5–15 cm for the duration that matters. The anchors are the reaction mass. The drone does not carry free-flight translation mass. A free flyer would reintroduce either a range the dipole equation refuses or an intake the article refuses.
 
 ---
 
@@ -51,6 +56,14 @@ More than one anchor may be set around a base. One drone can cover more than one
 The magnetic field is not a control. Mars has no global field worth the name. The kite is the line, the bridle, and the wind.
 - **Both.** Overlap the passes. A single line through a lane leaves a ridge of what was urged aside. A second pass, offset, is the clear.
 
+### Three-sphere configuration (Magneton Mode)
+
+A later option, not the first article. Three spheres, linked by extendable-retractable cross-lines, can deploy into a hollow formation and retract into a compact interlinked unit. The formation is a kite in high wind and a focused head when the cross-lines are drawn short. It is not a free-space magnetic focus.
+
+The cross-lines are the same braid and Jamline leaders as the tethers. They pay out and reel in. In the deployed state the three spheres hold a volume. In the retracted state they nest. The magnetic pairs and the dielectrophoretic waves still fall off with distance. Three spheres raise the gradient near each face. They do not move a useful force to a meter. A claim that the vertices can be woven into a focused sweep at a meter is refused. The dipole fall-off is not a refinement gap.
+
+The configuration is useful for coverage and for stow. A deployed formation covers more of a lane in one pass. A retracted unit is the storm posture and the garage posture. It is not a solution to the range limit. The working height remains the published bottom of the pass. M0 for the three-sphere case is a later coupon. The single-sphere article closes first. The mass and power tables above are for the single sphere. A three-sphere build publishes its own landing.
+
 ## Fans, Mars article
 
 The fan is a translation tool in thin air. It is not a vacuum and it is not a filter.
@@ -59,6 +72,14 @@ The fan is a translation tool in thin air. It is not a vacuum and it is not a fi
 - **No filter tray.** A screen that extends, spins, and shakes is a collector with extra steps. It clogs, it adds a mechanism, and it contradicts the no-intake rule. Refused.
 - **How it stays clear.** The same traveling pair that clears a lane is biased across the fan face while the shutter is shut, so fines do not sit on it. The blades are a shedding geometry, pitched to throw a grain outward rather than hold it. Bearings are sealed.
 - **Size.** Catalog ducted fans, sized for a density-matched flow, not for an Earth hover. Published diameter and thrust on the Mars-like bench. A fan that only works in sea-level air has failed the article.
+
+### Atmosphere as a medium, not a blower
+
+Wind on Mars is already in the design. The kite posture uses it. The harmonic field uses it as a coupling medium. Spending the atmosphere as a high-powered blower is a different claim, and it is refused as a primary mode.
+
+A filtered burst tank or a concentrated blowing sweep would move dust where air exists. It would also introduce an intake, a filter, a pressure vessel, and a new failure set. The filter clogs. The tank is mass. A burst that is not perfectly directed spreads dust onto a neighbor. The same function does not exist on an airless surface. The magnetic half, the dielectrophoretic wave, and the close-range photon burst are the tools that work in both worlds. A blower that only works in one world, and that reintroduces the intake the article refused, is not the efficient use of the available forces.
+
+The design uses the atmosphere where it is free: as a medium for the harmonic field, and as the wind that holds the kite. It does not harvest it into a tank. A small, filtered burst remains an open question for a later, optional Mars-only coupon. It is not the path that makes the magnetic range reliable at a meter. The magnetic range is set by the dipole fall-off. A blower does not change that.
 
 ## Core premise
 
@@ -199,6 +220,10 @@ A cast, a reel, and a braid. The fishing problem and this one are the same. A th
 
 The swing is the mission. A flight past the anchors is not this mode. The line is not a power tether and not a comms line. The Jamline leader takes the shock. The braid sheds.
 
+### Tether materials
+
+A braided line in vacuum with sub-10-micron fines will pack, not shed. Vibration can drive fines deeper into the weave. The two-lip lock will see that as abrasion or a jam. The Jamline leaders are already short and shear-thickening. The braid is the running line. A monofilament or a coated smooth line sheds better. That is a materials change, not a new mechanism. The first article uses the braid. A monofilament option is published if the bench shows the braid beards.
+
 ## Fields
 
 Orientation. M0 replaces every figure. A landing outside a band is published. It does not fail for missing the band.
@@ -213,11 +238,31 @@ Orientation. M0 replaces every figure. A landing outside a band is published. It
 
 The pair is traveling. A static setting that plates the hull fails. The magnetic half moves the susceptible fraction. A Halbach packing is the option for the gradient. Strong on the lane side, weak on the hull side, so the anti-plating rule is in the geometry.
 
+### Layering and phase
+
+A multi-layer Halbach, or an equivalent nested packing, raises the face gradient without raising the average power by the same factor. An outer layer cancels more of the back field. An inner layer sets the working gradient. Soft-iron or high-permeability poles between the coils concentrate flux into a smaller region at the face. The inserts do not create a free-space focus. They shorten the path the flux takes, so more of it passes through the volume near the face.
+
+Independent phase and amplitude on the face coils steer a high-gradient zone along the lane and narrow it. A short, high-current pulse into one layer, while the others hold a steady bias, raises the peak gradient for the duration of the pulse. The average power stays the same. The geometry is fixed in advance. The pulse does not create a new focus. It raises the gradient inside the geometry that already exists.
+
+None of these arrangements creates a free-space focus. $\nabla \cdot \mathbf{B} = 0$ holds for any coil, permanent magnet, or pulsed current. The field lines form closed loops. The high-gradient region stays near the face. A map that shows the field layered still shows a rapid drop beyond a few centimeters. A pulsed or conditional phase can move that region and raise its peak. It cannot move the region to an arbitrary distance and keep the strength. A claim that the vertices can be woven into a focused sweep at a meter is refused. The force on a grain still drops rapidly with distance.
+
+The practical combination is the multi-layer packing, the steered phase, and the pulsed layer, used at the published working height. A bench that maps the gradient at $5\,\mathrm{cm}$ and at $20\,\mathrm{cm}$ under the layered, pulsed condition shows whether the combination clears a lane. It does not show a focused spot at a meter.
+
+### Swing-timed pulse
+
+The pulse is timed to the bottom of the arc. The face is closest to the dust at the bottom of the pass. That is where a higher peak gradient produces the most force on a grain. At the top of the arc the face is farther from the surface. A pulse there raises the gradient in a volume that contains less dust. The average power budget is unchanged if the pulse is short and the rest of the arc runs at the bias.
+
+A second, lower pulse at the top of the arc is optional. It can shed fines that have ridden the film or the shell during the rise, before the next bottom. It is not required for the lane. The landing track still says whether the edge is growing.
+
+The pulse does not change the dipole fall-off. A grain that is a meter away still sees a weak field. The pulse only raises the peak inside the volume the face already occupies at the bottom of the pass. That is the efficient use of the available power. A claim that the timed pulse moves a useful force to a meter is refused.
+
 ### The uncharged fraction
 
 Dielectrophoresis covers the grains the magnetic half misses and a charge does not mark. A non-uniform electric field polarizes a neutral grain and pulls it. Multi-phase, so the field travels and the grain walks off the lane instead of pinning to an electrode. This is the vacuum tool for the refused fraction, and it works in air as well.
 
 Electrodynamic shields are demonstrated on a surface. NASA has flown one on glass and on a radiator. Using the same wave across a gap to move loose ground dust is not that result. It is the claim this page tests. A bench that only repeats the surface case has not cleared a lane.
+
+Dielectrophoretic force falls off steeply. A 300 V wave at 5–15 cm is not a primary mover. DEP is a near-field assist for the uncharged fraction when the drone is low. The magnetic pair and the harmonic field do the bulk work. The landing track says whether the uncharged fraction moved.
 
 Voltage has a ceiling, and it is not a single number. Breakdown depends on the gap, the electrode shape, the gas, and the contamination, not on pressure alone. Orientation ceiling $300\,\mathrm{V}$ across the published gap on the Mars article. The vacuum article may run higher. A corona event is a failed setting. The real ceiling is whatever the envelope test measures for that geometry.
 
@@ -331,6 +376,8 @@ These are Mars rules for the sound and the draft. The clear-before-start rule is
 The body is a globe. A core column runs through the poles, and the inner body and the outer shell both ride it. The column is the axis. The inner body carries the fields, the cells, and the gel.
 
 The transmission is a magneto-rheological coupling on the column. A sealed disc of fluid whose viscosity follows a magnetic field. Field off, the fluid is thin and the shell freewheels. Field on, the fluid thickens and the shell locks to the column. Between those, the field sets the slip and the slip is the speed. RPM is a current. No gears. It fails soft. Lose the field and the shell freewheels instead of seizing. In vacuum the field is held and the shell stays locked. In air the field is trimmed and the shell turns at the rate the through-flow wants. Same family as Mag-Path. A fluid that answers a field, used here for torque.
+
+A rotating clearance gap on a dirty belly will take fines. Field bias and a photon sweep are optimistic for a moving gap. A sealed labyrinth or a magnetic-levitation face would close the gap. That is a larger change. The current design names the gap as a service item and a falsifier. A shell that locks to the column has failed. The root is mechanical.
 
 Nothing hangs off the sphere. The shape stays a sphere.
 
@@ -524,6 +571,8 @@ A failed spiral is a failed mode. It is not a failed dust article if the fields 
 
 ## Campaign M0
 
+M0 replaces the orientation numbers in this document. A bench lane is sufficient. The article does not claim a worksite flight until the measurements exist.
+
 - **M0-C.** A chirp against a published library. Known classes match. An unknown is reported as unknown.
 - **M0-L.** A lane seeded with a known mix. Fields on, drone advances. Dust leaves the lane. Mass aboard the drone does not rise.
 - **M0-P.** Fields off. The same pass. The lane does not clear. The difference is the result.
@@ -531,7 +580,7 @@ A failed spiral is a failed mode. It is not a failed dust article if the fields 
 - **M0-T.** A braid and leader, published diameter and break strength. A pumped spiral on a bench anchor grows the radius. A limp payout without the pump does not. The line does not collect a dust beard.
 - **Two worlds.** Moon-like and Mars-like reported apart. Not averaged.
 
-M0 does not fly a worksite. A bench lane is enough to close the coupon.
+A landing that differs from the orientation numbers publishes the landing. The design does not depend on any number that has not been measured.
 
 ## Refuse
 
@@ -578,6 +627,10 @@ M0 does not fly a worksite. A bench lane is enough to close the coupon.
 - What library is enough for a first Moon mix and a first Mars mix?
 - What gel life is real against abrasion, once the coat is vacuum-stable?
 - What thrust does the Mars fan actually make on a density-matched bench?
+- Does the layered, pulsed Halbach raise the gradient enough at $5\,\mathrm{cm}$ and at $20\,\mathrm{cm}$ to clear a lane, or does the dipole fall-off still set the limit?
+- Is a small, filtered Mars-only burst tank a useful later coupon, or does it reintroduce the intake and the failure set the article refused?
+- Does a monofilament or coated line shed fines better than the braid, or does the braid hold for the service interval?
+- Can the gel be made to circulate, filter heavy particles to the outer skin, and eject them, or is replacement at service the simpler path?
 
 ## Closing
 
