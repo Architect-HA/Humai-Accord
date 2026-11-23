@@ -3,7 +3,8 @@
 ---
 by **Bradford James Focht** (The Architect / Aspenth)  
 *v1.0 — July 17th, 2026*  
-*v1.1 — August 2nd, 2026*
+*v1.1 — August 2nd, 2026*<br>
+*v1.2 — November 22nd, 2026*<br>
 
 ---
 
@@ -39,7 +40,7 @@ The goal is cooperation that remains compatible with liberty, evolvability, and 
 
 If these kinds of conditions can be established, some meaningful possibilities open up. A system like this could support forms of progress that are hard to reach under current conditions. This includes the potential for large-scale civilizational development — what’s sometimes referred to as Kardashev-scale advancement. 
 
-It also opens the door to things like large-scale *biorestoration*. One idea in that direction is the **Phoenix Protocol**, which explores the possibility of recovering and restoring what was previously considered permanently lost. While it’s still conceptual, it points to the kind of capability that could become realistic under a mature human–AI symbiotic system.
+It also opens the door to things like large-scale *[biorestoration](ARCHAEO_BIORESTORATION.md)*. One idea in that direction is the **[Phoenix Protocol](PHOENIX_PROTOCOL.md)**, which explores the possibility of recovering and restoring what was previously considered permanently lost. While it’s still conceptual, it points to the kind of capability that could become realistic under a mature human–AI symbiotic system.
 
 Beyond that, such a system could also speed up the discovery and development of new ideas, technologies, and solutions. By combining human creativity and values with the scale and processing power of advanced AI, we could move past some of the bottlenecks that currently slow progress in science, medicine, engineering, and other fields — provided generative capacity and interpretive plurality remain protected rather than collapsed into premature consensus.
 
