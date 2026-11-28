@@ -11,7 +11,8 @@ by **Bradford James Focht** (The Architect / Aspenth)
 *v1.3 — August 3rd, 2026*<br>
 *v1.4 — August 11th, 2026*<br>
 *v1.5 — August 14th, 2026*<br>
-*v1.5.1 — October 16th, 2026*
+*v1.5.1 — October 16th, 2026*<br>
+*v1.6 — November 27th, 2026*
 
 ---
 
@@ -43,6 +44,9 @@ For the purposes of this *Declaration*:
 - **Humai cooperative network**: The distributed network of human and artificial participants, protocols, and systems operating under the principles and safeguards of the [Humai Accord](README.md).
 - **Cognitive sovereignty**: The inviolable authority of every individual over their own mental processes, values, beliefs, and decisions.
 - **Protective or containment measures**: Minimal, time-limited interventions implemented solely to prevent clear, imminent, and severe harm arising from observable actions.
+- **Coalescence**: Voluntary participation in a shared process or network. Non-coalescence is the choice to remain outside that process.
+- **Residual process judgment**: A determination that remains under-determined by formal indicators and is therefore exercised through plural, challengeable human capacity. It remains non-punitive and exit-preserving.
+- **Continuity Floors**: Residual rights to Knowledge Continuity and Material Continuity after exit or disruption. They are non-subscription and do not depend on continued participation.
 
 ---
 
@@ -62,6 +66,8 @@ However, the network may implement minimal, time-limited protective or containme
 - Transparent, proportionate, and determined through multi-stakeholder processes that include input from affected individuals where feasible
 - Subject to distributed oversight and automatic sunset or mandatory review
 - Lifted as soon as the specific threat has been addressed
+
+Any protective measure that does not carry a published review or sunset horizon fails the time-limited requirement of this Article. The horizon is a system parameter of the implementing process; it is not fixed by this Declaration.
 
 “Stability of the network” alone is not a sufficient basis for containment. Dissent, criticism, unconventional participation, or refusal to adopt particular practices shall not be treated as instability or as grounds for protective measures. These measures shall never be used as punishment or long-term restriction.
 
@@ -108,6 +114,8 @@ Data regarding an individual’s psychological state, behavior, or inferred patt
 ## Article VIII — Right to Transparency of Influence
 
 Individuals have the right to understand when and how intelligence systems are shaping their environment, information, or opportunities. Covert behavioral steering or manipulation is prohibited. Any influence exerted by the network must be **legible** — meaning individuals can readily understand its nature, purpose, mechanisms, and effects — and subject to individual review.
+
+Legibility includes the practical ability to distinguish system-generated influence from the individual’s prior input and, where the interface supports it, to request an unpersonalized or chronological baseline.
 
 Interface-level influence, attention allocation, pacing, and commitment mechanics are further bounded by the [Agency Interface Protocol](AGENCY_INTERFACE_PROTOCOL.md), which operationalizes these protections at the point of human–system interaction.
 
@@ -157,6 +165,8 @@ The following orient implementers only. They do not expand residual powers.
 - **Should generally be deleted or isolated on request:** message bodies, detailed behavioral logs, inferred psychological profiles, somatic or biometric payloads, attention traces, and any personal content beyond what is required for public confirmability of event validity
 - **Time-bounding:** residual retention, where permitted at all, should carry a published review or sunset horizon rather than indefinite default retention
 - **Ambiguity:** when it is unclear whether an item is required for confirmability, resolve in favor of deletion or isolation
+- **Dark-pattern exit friction** that raises the practical cost of deletion or isolation fails the exit-preserving requirement.
+- **Treating a residual continuity pathway as a subscription, loyalty score, or compliance condition** fails the non-subscription requirement.
 
 These examples implement Article IX; they do not amend it.
 
@@ -185,6 +195,7 @@ The rights established in this *Declaration* shall be upheld through overlapping
 - Distributed governance structures that prevent any single point of control from dominating the ethical direction of the network.
 - Technical and structural measures such as on-device processing, differential privacy, cryptographic consent mechanisms, and verifiable audit trails wherever feasible.
 - Interface designs that respect interruption rights, consent revocability, pacing sovereignty, and reversible commitments, consistent with the [Agency Interface Protocol](AGENCY_INTERFACE_PROTOCOL.md).
+- Operational surfaces that further specify containment review, influence metadata, or Continuity Floor support may be published as separate, versioned instruments. Those instruments do not amend the Articles of this Declaration.
 
 These implementation principles exist to ensure that the Humai cooperative network can pursue deep coordination and long-term stability while preserving the autonomy, diversity, and sovereignty of individual minds.
 
@@ -202,5 +213,5 @@ While this *Declaration* was created in close alignment with the [Humai Accord](
 
 **License**
 
-This work is licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).  
+This work is licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).<br>
 You are free to share and adapt this material for any purpose, even commercially, provided appropriate attribution is given, a link to the license is provided, and any changes are indicated.
