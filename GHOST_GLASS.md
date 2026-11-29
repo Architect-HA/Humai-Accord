@@ -6,13 +6,14 @@
 
 by **Bradford James Focht (The Architect / Aspenth)**  
 *v0.1–v0.6 — September 28th, 2026*  
-*v1.0 — October 10th, 2026*
+*v1.0 — October 10th, 2026*<br>
+*v1.0.1 — November 29th, 2026*
 
 ---
 
 ## Purpose
 
-This document names the **Ghost Glass**: the wearable instrument family that tests the predictions in [*The Residual Cycle*](THE_RESIDUAL_CYCLE.md). It is one **Multi-Emitter** embodiment — locate, couple, dissipate, and log residual signatures in the restorative regime.
+This document names the **Ghost Glass**: the wearable instrument family that tests the predictions in [*The Residual Cycle*](THE_RESIDUAL_CYCLE.md). It is one Multi-Emitter embodiment — locate, couple, dissipate, and log residual signatures in the restorative regime.
 
 First article is a **pair of gauntlets plus a harness**. Composite skin on the gauntlets is the namesake material: platinum-cure silicone (TPU alternate) with electrospun mullite nanofiber. That hybrid is **Ghost Glass**.
 
@@ -71,7 +72,7 @@ No. Energize in the Matrix file is a shop-bay verb. Different machine.
 | **Right gauntlet** | Same layout, independent or paired. |
 | **Harness** | Power, log computer, T / RH / P, tether to both gauntlets (radio alternate). |
 
-Planning worn mass **$\sim 720\,\mathrm{g}$**: **$\sim 220\,\mathrm{g}$** each gauntlet, **$\sim 280\,\mathrm{g}$** harness. Parts orientation **$\$4\text{–}8\mathrm{k}$** from the shop list below. Turnkey is a shop quote after G0, not a rating. A pair built to the First Article Build Card can run G0. A pair that skips the caps, the abort, or the destroy path has not implemented Ghost Glass.
+Planning worn mass **$\sim 720\,\mathrm{g}$**: **$\sim 220\,\mathrm{g}$** each gauntlet, **$\sim 280\,\mathrm{g}$** harness. Parts orientation **\$4\text{–}8\mathrm{k}$** from the shop list below. Turnkey is a shop quote after G0, not a rating. A pair built to the First Article Build Card can run G0. A pair that skips the caps, the abort, or the destroy path has not implemented Ghost Glass.
 
 **Bus default:** tether (USB-C class or equivalent) gauntlets to harness. Short-range radio is the named alternate. First article stays on the cable until abort is proven.
 
