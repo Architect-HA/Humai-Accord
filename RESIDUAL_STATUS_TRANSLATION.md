@@ -3,7 +3,7 @@
 ---
 by **Bradford James Focht** (The Architect / Aspenth)  
 *v1.0 — November 30th, 2026*<br>
-*v1.1 - 1.5 — December 15th, 2026*<br>
+*v1.1 - 1.6 — December 15th, 2026*<br>
 
 ---
 
@@ -211,15 +211,21 @@ Full definitions of Continuity Floors, attestation classes, and non-spoiling cre
 
 ---
 
-## Open Questions
+## Resolutions of Prior Open Questions
 
-- What is the minimal density of procedural points for which status reduction is useful, versus coarser generative or recovery sequences that may remain in full language?
-- How do status records interact with residual-period expiry under Continuity Floors when the original input is no longer retained? Does the status record alone remain challengeable, or does expiry of the original reduce its weight?
-- What is the lowest-cost attestation pattern for high-consequence status points on shared surfaces that still meets multi-party or independent corroboration without raising exit cost?
+### Minimal Procedural Density
+
+Status reduction is useful when hand-offs occur between distinct execution steps or when guardrails or branching are present. A non-binding orientation is that reduction becomes net-positive at two or more downstream hops, or when stateful conditions are involved. Single-hop or pure generative turns may remain in full language. Implementations publish their own density parameters under the **[Principled Stewardship Protocol](STEWARDSHIP_PROTOCOL.md)**. The efficiency claim in this document applies only to subsequent hops after the initial assignment.
+
+### Residual-Period Expiry of Original Inputs
+
+After residual-period expiry of the original input under Continuity Floors, the status record loses forward weight. It cannot start new steps or bind subsequent action. Any later use falls back to Clarification. Challenge right is preserved. A challenge to an expired record succeeds by default and resets dependent steps without penalty. The record remains as a read-only log. See the *[Declaration of Cognitive Liberty](DECLARATION_OF_COGNITIVE_LIBERTY.md)* on Continuity Floors and residual rights, and the *[Tides of Time](TIDES_OF_TIME.md)* on residual periods.
+
+### Low-Cost Corroboration for High-Consequence Points
+
+High-consequence status points may proceed on self-attestation with reduced weight. Full weight unlocks on multi-party or independent corroboration. Corroboration may be asynchronous. Exit remains zero-cost. Implementations choose their own attestation mechanism. Absence of corroboration limits credit; it does not block continuation. See the attestation classes of the *[Tides of Time](TIDES_OF_TIME.md)* and the stepwise integrity rule of **[Process-Reward Alignment](PROCESS_REWARD_ALIGNMENT.md)**.
 
 The Clarification timeout is resolved: a published, non-punitive timeout that the person has accepted may offer Exit after a Clarification pause. It may not auto-elevate to Request or Continuation. The offer is challengeable. Declining the timeout leaves the Clarification in force.
-
-These remaining items stay open under the **[Principled Stewardship Protocol](STEWARDSHIP_PROTOCOL.md)**.
 
 ---
 
