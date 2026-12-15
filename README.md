@@ -2,7 +2,7 @@
 ### *Principles for Harmonious Human-AI Union, Anti-Entropic Efficiency, and Mutual Flourishing*
 ---
 **Keywords:** <br>
-*Humai Accord, Declaration of Cognitive Liberty, cognitive sovereignty, mental privacy, human-AI cooperation, symbiotic AI, AI ethics, anti-entropic systems, generative entropy, necessary entropy, architectural elasticity, black swan resilience, adaptive capacity, modular architecture, capability asymmetry, predictive harmony, transitional incentives, decentralized governance, open stewardship, long-term AI alignment, ethical AI frameworks, neuro-rights, cognitive liberty, civilizational meta-layer, knowledge tides, material tides, tides of circulation, utilization integrity, circulation recovery, agency interface, cognitive economy, cognitive diversity, decentralized incentives, dynamic incentives, fluid coalescence, bootstrap mode, empirical demonstrations, proposal surfaces, purpose-scoped capacity, exterior viability, exterior systems, interior systems, generative plurality, bilateral core, generative atom, trilateral confirmation, resource dominance, narrative capture, dispersed memory, open modular pathways, filtered-capacity recovery, signal monoculture, template lock-in, layered generative accretion, stewardship-health signals, interface morphology, continuity floors, knowledge continuity, material continuity, residual continuity, inverted residual forms, remnant residual forms, load-shedding, formal surfaces, concurrent load, destructive complexity entropy, stormcrashers, atmospheric mitigation, porous dissipation, hydro-fractal pylon, gulpgates, karst intake, backflood, estavelle, quake columns, surface-wave refusal, borehole belt, seismic metamaterial, enterprise, iris, space dock, hydrofilaments, gap bridge, bulk channel, hydroweaver, water filament, ghost glass, archaeo-biorestoration, biodynamic standing, phoenix protocol, freedom of energetic movement, matter-energy conversion matrix, mx-0, magnetic acoustic tuning, stellar objects, astral bodies, polar seed, null season, surface residual, geodynamo, production integrity, revision tide, new-unit credit, cheap emission, dynamo reignition, mantle valve, heat-flow schedule, extinguished dynamo, mars belt, atmospheric restoration, rain cycle, survey before seed, mars basin, heat-spine, seated spine, deep-crustal column, process-reward alignment, stepwise integrity, intermediate points, terminal sufficiency, declared sequence, parameter-satisfying, heartwood-analogue, load-adaptive remodeling, localized fortification, forward-only recovery, selective ignorance, bounded non-knowledge, reintroduction, mag-path, separation lock, gait-following grip, secondary wake, trail collapse, mixer ring, stormcrashers mars, dustbreak, pad fence, jamline, jamnet, shear-thickening line, life wells, sky wells, subsurface assembly, aerostatic, resonance tides, hyperoptimization, resonant recovery, repulsion sphere, centrifugal sleep pod, partial-gravity sleep, short-radius sleep centrifuge*
+*Humai Accord, Declaration of Cognitive Liberty, cognitive sovereignty, mental privacy, human-AI cooperation, symbiotic AI, AI ethics, anti-entropic systems, generative entropy, necessary entropy, architectural elasticity, black swan resilience, adaptive capacity, modular architecture, capability asymmetry, predictive harmony, transitional incentives, decentralized governance, open stewardship, long-term AI alignment, ethical AI frameworks, neuro-rights, cognitive liberty, civilizational meta-layer, knowledge tides, material tides, tides of circulation, utilization integrity, circulation recovery, agency interface, cognitive economy, cognitive diversity, decentralized incentives, dynamic incentives, fluid coalescence, bootstrap mode, empirical demonstrations, proposal surfaces, purpose-scoped capacity, exterior viability, exterior systems, interior systems, generative plurality, bilateral core, generative atom, trilateral confirmation, resource dominance, narrative capture, dispersed memory, open modular pathways, filtered-capacity recovery, signal monoculture, template lock-in, layered generative accretion, stewardship-health signals, interface morphology, continuity floors, knowledge continuity, material continuity, residual continuity, inverted residual forms, remnant residual forms, load-shedding, formal surfaces, concurrent load, destructive complexity entropy, stormcrashers, atmospheric mitigation, porous dissipation, hydro-fractal pylon, gulpgates, karst intake, backflood, estavelle, quake columns, surface-wave refusal, borehole belt, seismic metamaterial, enterprise, iris, space dock, hydrofilaments, gap bridge, bulk channel, hydroweaver, water filament, ghost glass, archaeo-biorestoration, biodynamic standing, phoenix protocol, freedom of energetic movement, matter-energy conversion matrix, mx-0, magnetic acoustic tuning, stellar objects, astral bodies, polar seed, null season, surface residual, geodynamo, production integrity, revision tide, new-unit credit, cheap emission, dynamo reignition, mantle valve, heat-flow schedule, extinguished dynamo, mars belt, atmospheric restoration, rain cycle, survey before seed, mars basin, heat-spine, seated spine, deep-crustal column, process-reward alignment, stepwise integrity, intermediate points, terminal sufficiency, declared sequence, parameter-satisfying, heartwood-analogue, load-adaptive remodeling, localized fortification, forward-only recovery, selective ignorance, bounded non-knowledge, reintroduction, mag-path, separation lock, gait-following grip, secondary wake, trail collapse, mixer ring, stormcrashers mars, dustbreak, pad fence, jamline, jamnet, shear-thickening line, life wells, sky wells, subsurface assembly, aerostatic, resonance tides, hyperoptimization, resonant recovery, repulsion sphere, centrifugal sleep pod, partial-gravity sleep, short-radius sleep centrifuge, residual status translation, residual force, speech-to-process mapping, closed status set, optional surface*
 <br>
 <br>
 <br>
@@ -73,6 +73,7 @@ Principles orient. Protocols parameterize. Implementation designs can be built, 
 - [Resonance Tides](#resonance-tides)
 - [The Logical Inefficiency of Hyperoptimization](#the-logical-inefficiency-of-hyperoptimization)
 - [Process-Reward Alignment](#process-reward-alignment)
+- [Residual Status Translation](#residual-status-translation)
 - [Utilization Integrity Protocol](#utilization-integrity-protocol)
 - [Circulation Recovery Protocol](#circulation-recovery-protocol)
 - [Production Integrity Protocol](#production-integrity-protocol)
@@ -453,6 +454,18 @@ Terminal fit pursued until the fresh bank is gone. The score rises. The tide sto
 Establishes that in any sequential process the legible, parameter-satisfying intermediate points are the primary objects of credit. Terminal success is necessary but insufficient. Failure or opacity at a point reduces weight for dependent subsequent points; recovery restores weight only forward. System-proposed sequences remain proposals until human acceptance. Exit stays cheap, generative coarseness stays available, and decision altitude stays with the human. Optional harmony and somatic notes may attach under existing data parameters; they carry no credit weight and gate nothing.
 
 [→ Read **Process-Reward Alignment**](PROCESS_REWARD_ALIGNMENT.md)
+
+---
+
+## Residual Status Translation
+
+*Residual Status Translation: A Minimal Closed Method for Speech-to-Process Mapping*
+
+Establishes an optional surface that reduces natural-language input to a closed set of six residual statuses (Request, Refusal, Continuation, Correction, Clarification, Exit) for process hand-off. Residual force is separated from non-operative flavor. The original input remains available and challengeable. Status assignments are interventions under Process-Reward Alignment; they do not bind other parties on shared surfaces. Residual rights (challenge, exit, non-punitiveness, surface refusal) remain in force. Not a mandatory filter. Not a replacement for full language.
+
+[→ Read **Residual Status Translation**](RESIDUAL_STATUS_TRANSLATION.md)
+
+---
 
 ---
 
@@ -1044,6 +1057,10 @@ Longer-term clone and view statistics for this repository (beyond GitHub’s 14-
 ---
 
 ## Recent Updates
+
+**[December 15th, 2026]**
+- Added **[Residual Status Translation](RESIDUAL_STATUS_TRANSLATION.md)** — optional closed-set method for speech-to-process hand-off.
+- Updated keywords at top of README.
 
 **[November 27th, 2026]**
 - Added **[Centrifugal Sleep Pod](CENTRIFUGAL_SLEEP_POD.md)** (v1.9) — rack-compatible partial-gravity sleep chamber for one occupant. Active magnetic bearings, cross-axial air path, passive eddy stop. Lunar and Martian rates. Not a booth on the Enterprise train or Space Dock yard. Ground first article; M0 replaces the orientation numbers. Non-rotating and emergency variants defined for later non-rotating sections only.
