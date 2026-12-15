@@ -3,7 +3,7 @@
 ---
 by **Bradford James Focht** (The Architect / Aspenth)  
 *v1.0 — November 30th, 2026*<br>
-*v1.1 - 1.4 — December 15th, 2026*<br>
+*v1.1 - 1.5 — December 15th, 2026*<br>
 
 ---
 
@@ -38,6 +38,8 @@ A status is assigned only when the input supports it. If the input supports none
 
 Refusal and Exit may be unconditional or conditional. An unconditional Refusal or Exit halts immediately. A conditional Refusal or Exit is a guardrail attached to an active step or sequence; it is evaluated at the named point and does not halt earlier steps. The distinction is recorded with the status. See the Forward Path.
 
+Refusal of a step that is a blocking dependency for subsequent steps pauses the chain in Clarification. It does not silently skip the refused step, and it does not auto-elevate to Exit. The person may later issue Continuation, Correction, or Exit.
+
 These are system parameters. An implementation that treats the reduced form as mandatory, or that allows flavor to change weight, is outside the method.
 
 ---
@@ -46,7 +48,7 @@ These are system parameters. An implementation that treats the reduced form as m
 
 1. Receive the original input. Preserve it.
 2. Assign residual status or statuses from the closed set. If the input is compound, assign statuses in the order of residual force. Unconditional Refusal and Exit take precedence over Request and Continuation. Conditional Refusal and Exit are recorded as guardrails and evaluated at their target. Correction is applied before Continuation when both are present.
-3. Map each status to the corresponding process step or code action. When the target step is not uniquely determined by context, the status record includes a `target_step_ref` (or equivalent identifier) that names the step or scope. Absence of a required target reference is treated as Clarification.
+3. Map each status to the corresponding process step or code action. When the target step is not uniquely determined by context, the status record includes a `target_step_ref` (or equivalent identifier) that names the step or scope. Absence of a required target reference is treated as Clarification. An unparseable or underspecified guardrail expression is also treated as Clarification. The active step does not start until the condition is resolved or the person issues a new status.
 4. Record the assignment, the original input, the target reference if required, any condition, and the time. The record is challengeable.
 
 The reduced form is never the sole record. The original input remains available on request for the duration of the process chain and for any residual period defined by Continuity Floors. Status records themselves remain subject to the same residual-period rules as other process records. See the *[Declaration of Cognitive Liberty](DECLARATION_OF_COGNITIVE_LIBERTY.md)* on residual rights and the *[Tides of Time](TIDES_OF_TIME.md)* on attestation and residual periods.
@@ -190,6 +192,7 @@ The method does not claim lossless translation of all possible meaning. It claim
 - Acting on a predicted status without an attested intervention.
 - Treating a conditional Exit or Refusal as an immediate halt, or an unconditional Exit or Refusal as a later guardrail.
 - Acting on a status that requires a target reference when none is present.
+- Acting on a conditional Refusal or Exit whose guardrail expression is unparseable or underspecified.
 
 Any of these places the implementation outside the method. See the recognized failure modes in the **[Agency Interface Protocol](AGENCY_INTERFACE_PROTOCOL.md)** and the anti-theater and dependency rules in **[Process-Reward Alignment](PROCESS_REWARD_ALIGNMENT.md)**.
 
