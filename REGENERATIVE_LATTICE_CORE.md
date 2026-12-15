@@ -11,6 +11,7 @@ by **Bradford James Focht** (The Architect / Aspenth)
 *v1.15 — October 16th, 2026*<br>
 *v1.16 — October 17th, 2026*<br>
 *v1.16.1 — October 18th, 2026*<br>
+*v1.17 — December 15th, 2026*<br>
 
 ---
 
@@ -420,6 +421,30 @@ A station may publish “RLC-10-P” as the same cassette with this source kit s
 ### Module B — Circulatory tree
 
 Branched heat pipes. Trunks leave the shield. Limbs feed independent Stirling heads. One limb failure does not kill the cassette. Circulation is thermal and closed. This is the primary Circulation Recovery path.
+
+#### Multi-scale circulatory orientation (fractal convection and re-heating)
+
+The circulatory tree may be refined as a multi-scale network rather than a single-generation branch. Trunks leave the shield. Primary limbs feed Stirling heads. Secondary and tertiary limbs may re-enter a measured fraction of reject heat before final rejection. The refinement does not change the primary conversion order, the Stirling-first rule, or the status of the lattice as a shielded buffer. It changes only the topology of the paths that already exist.
+
+**Fractal convection.**  
+A self-similar branching pattern packs several length scales into the same tree. Larger trunks carry the main heat load. Smaller limbs carry lower-grade heat. Pore-size or edge-length spectra (the same orientation used in the hydro-fractal of *[Stormcrashers](STORMCRASHERS.md)*) may be applied to limb diameter and spacing so that local temperature or local failure does not collapse the whole flow. One limb failure still does not kill the cassette. The physics that matters is the graded heat-flux profile across scales, not the brand name of the fractal.
+
+**Re-heating.**  
+A measured fraction of reject heat may be returned to a smaller limb rather than sent only to the thermoelectric bus or the radiator. The return is a re-grading step: heat that has already passed a Stirling head is allowed to re-enter a lower-temperature branch where it can still perform work or stabilize a downstream segment. The fraction is logged. It is not folded into a Stirling efficiency claim or a lattice capacity claim. A re-heating loop that returns nothing does not fail the cassette. A warm face with no logged return is a failed joint, not a scram.
+
+**Rules.**  
+- Circulation remains thermal and closed.  
+- Primary conversion remains free-piston Stirling. Brayton remains a later fork.  
+- Reject heat remains mission energy. Re-heating is one permitted use of that energy before final rejection.  
+- TE watts continue to be logged on their own channel.  
+- The lattice stays outside the shield and remains a ride-through buffer.  
+- No new energy source is claimed. No change in conversion efficiency is claimed.  
+- Implementations publish their own branching density and re-heating fraction under the **[Principled Stewardship Protocol](STEWARDSHIP_PROTOCOL.md)**.  
+
+**Orientation bands (non-binding).**  
+A first useful re-heating fraction is on the order of 5–15 % of the reject stream at a given limb, returned to the next smaller scale. Higher fractions are allowed if the downstream limb can accept the heat without exceeding its temperature rating. The exact fraction and the number of scales are implementation parameters, not fixed values.
+
+This orientation is optional. A cassette that uses only the single-generation tree described above remains fully compliant. The multi-scale form is a later refinement of the same Circulation Recovery path.
 
 ### Module C — Primary conversion
 
