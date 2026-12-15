@@ -3,7 +3,7 @@
 ---
 by **Bradford James Focht** (The Architect / Aspenth)  
 *v1.0 — November 30th, 2026*<br>
-*v1.1 - 1.6 — December 15th, 2026*<br>
+*v1.1 - 1.6.1 — December 15th, 2026*<br>
 
 ---
 
@@ -224,6 +224,8 @@ After residual-period expiry of the original input under Continuity Floors, the 
 ### Low-Cost Corroboration for High-Consequence Points
 
 High-consequence status points may proceed on self-attestation with reduced weight. Full weight unlocks on multi-party or independent corroboration. Corroboration may be asynchronous. Exit remains zero-cost. Implementations choose their own attestation mechanism. Absence of corroboration limits credit; it does not block continuation. See the attestation classes of the *[Tides of Time](TIDES_OF_TIME.md)* and the stepwise integrity rule of **[Process-Reward Alignment](PROCESS_REWARD_ALIGNMENT.md)**.
+
+### Clarification Timeout
 
 The Clarification timeout is resolved: a published, non-punitive timeout that the person has accepted may offer Exit after a Clarification pause. It may not auto-elevate to Request or Continuation. The offer is challengeable. Declining the timeout leaves the Clarification in force.
 
