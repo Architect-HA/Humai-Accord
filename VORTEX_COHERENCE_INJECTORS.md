@@ -3,7 +3,7 @@
 #### *Free-flying multi-scale injectors for short-duty reduction of compact atmospheric vortices*
 
 by **Bradford James Focht** (The Architect / Aspenth)  
-*v1.0 - v1.4 — December 15th, 2026*    
+*v1.0 - v1.5 — December 15th, 2026*    
 
 ---
 
@@ -17,11 +17,11 @@ This file is an **architecture and campaign document**. It is not a stamped cons
 
 The architecture is offered as a supporting technical instrument within the [Humai Accord](README.md). It is consistent with [*Necessary Entropy*](NECESSARY_ENTROPY.md), [*Why Walk When You Can Ride?*](WHY_WALK_WHEN_YOU_CAN_RIDE.md), [*Empirical Demonstrations*](EMPIRICAL_DEMONSTRATIONS.md), the **[Utilization Integrity Protocol](UTILIZATION_INTEGRITY_PROTOCOL.md)**, **[Process-Reward Alignment](PROCESS_REWARD_ALIGNMENT.md)**, and *[The Call to Code](THE_CALL_TO_CODE.md)*. Scale-out follows the same counting doctrine used in the *[Regenerative Lattice Core](REGENERATIVE_LATTICE_CORE.md)* and *[Stormcrashers](STORMCRASHERS.md)*: add sealed kits, do not invent a growable monolith.
 
-It is not a claim that a tornado or hurricane can be switched off, that one injector is a regional climate machine, or that internal injection stores residual or somatic signatures. Dual-use emitter, mesh, and power hardware is governed by the **Utilization Integrity Protocol**: this document describes protective coherence reduction only. Directed-energy, explosive, disintegration, and permanent atmospheric-heating modes are excluded.
+It is not a claim that a tornado or hurricane can be switched off, that one injector is a regional climate machine, or that internal injection stores residual or somatic signatures. Dual-use emitter, mesh, and power hardware is governed by the **[Utilization Integrity Protocol](UTILIZATION_INTEGRITY_PROTOCOL.md)**: this document describes protective coherence reduction only. Directed-energy, explosive, disintegration, and permanent atmospheric-heating modes are excluded.
 
 All performance bands below are provisional starting envelopes drawn from published laboratory air-tornado grid studies, numerical thunderstorm-heating simulations, acoustic-vortex interaction notes, and the flight-pattern discipline of *[Repulsion Sphere](REPULSION_SPHERE.md)*. They are orientation arithmetic for builders, not certified ratings. Campaigns D0–D1 exist so those envelopes can be replaced by co-verified measurements.
 
-Free-flying internal injection is not asked until an external porosity article (Stormcrashers A1 or an equivalent co-verified external wake) has closed. The parent wake supplies the measured flow the injector is asked to enter.
+Free-flying internal injection is not asked until an external porosity article (*[Stormcrashers](STORMCRASHERS.md)* A1 or an equivalent co-verified external wake) has closed. The parent wake supplies the measured flow the injector is asked to enter.
 
 ---
 
@@ -47,7 +47,7 @@ Use the fixed article when a permanent external porosity structure is the right 
 - Reference baseline airframe (perforated spherical shell with controllable circumferential bands)
 - Multi-scale mesh, residual-heat, or acoustic injection packages
 - Constant, burst, and hybrid injection modes
-- Flight patterns adapted from counted, short-duty organization (racetrack wave, kite posture, multi-unit overlap)
+- Flight patterns adapted from counted, short-duty organization (racetrack wave, kite posture, multi-unit overlap, tandem leader-follower chord, flow-assisted entry and tangential exit)
 - Recovery and fail-open paths
 - Orientation cost, mass, and power bands
 - Safety envelopes, instrumentation minima, launch-intercept-recovery sequence, and environmental limits
@@ -71,7 +71,7 @@ Use the fixed article when a permanent external porosity structure is the right 
 3. **Reject heat and residual motion are mission energy.** Re-grading or re-entry of residual heat follows the multi-scale circulatory orientation already licensed in the *[Regenerative Lattice Core](REGENERATIVE_LATTICE_CORE.md)*. An orientation re-heating fraction is 5–15 % of the residual stream at a given limb, returned to the next smaller scale. Higher fractions are allowed only if the downstream limb remains inside its temperature rating. The fraction is logged. It is not folded into an injection or coherence claim.
 4. **Fail open.** Loss of injection, power, or link returns the injector to a ballistic or parachute recovery path. It does not become a permanent obstacle. Emitters are current-limited and cannot remain enabled after a propulsion or recovery fault. Band actuators release to free-spin or a neutral-drag state.
 5. **Stepwise integrity.** Every injection pulse, dwell interval, flight-pattern segment, mode change, band-state change, and recovery event is a declared point under **[Process-Reward Alignment](PROCESS_REWARD_ALIGNMENT.md)**. Terminal “vortex gone” is not sufficient credit.
-6. **Overlap passes.** A single line through a region leaves residual coherence. A second pass, offset, is the clear. Any claim of a cleared segment requires a logged second offset pass. The same rule used for dust lanes in *[Repulsion Sphere](REPULSION_SPHERE.md)* applies here to coherence. This is a locked default.
+6. **Overlap passes.** A single line through a region leaves residual coherence. A second pass, offset, is the clear. Any claim of a cleared segment requires a logged second offset pass. The same rule used for dust lanes in *[Repulsion Sphere](REPULSION_SPHERE.md)* applies here to coherence. This is a locked default. A tandem leader-follower pair on offset radii satisfies the requirement when both units log the declared points; neither unit is required to reverse against the flow.
 
 ---
 
@@ -83,7 +83,7 @@ Use the fixed article when a permanent external porosity structure is the right 
 | Airframe | Perforated spherical or near-spherical shell with controllable circumferential bands (reference example) | A high-authority control surface set. A solid body. |
 | Injection | Measured release of small-scale turbulence, residual heat, or acoustic energy into wall or inflow | An explosion. A solid wall. |
 | Mode | Constant, burst, or hybrid (implementation parameter) | A fixed schedule claimed as optimal. |
-| Flight pattern | Racetrack wave, kite posture in high wind, multi-unit formation, or overlap pass | A hover station. A free-space magnetic focus. |
+| Flight pattern | Racetrack wave, kite posture in high wind, multi-unit formation, overlap pass, or tandem leader-follower chord | A hover station. A free-space magnetic focus. |
 | Recovery | Ballistic, parachute, or controlled exit | A requirement to remain inside until the vortex ends. |
 
 ---
@@ -174,6 +174,15 @@ On the injector optional acoustic emitters produce controlled pressure perturbat
 5. Coherence proxy (pressure-fluctuation spectrum, external radar reflectivity change, or equivalent co-verified proxy) is compared against the no-injection control. A null is a valid result.
 
 The three pathways are complementary, not interchangeable. An implementation publishes which pathways are active and the declared points at which each is enabled or disabled. A pathway that shows no measurable difference against the no-injection control in D0 may be disabled by the implementation without invalidating the article, provided the remaining pathways satisfy the locked defaults and declared-point rules. No pathway is claimed to switch a vortex off. Useful reduction, if measured, remains an array property after D1.
+### Flow-assisted logistics and optional phase-locked pulsing
+
+**Flow-assisted entry and tangential exit (preferred D1 logistics).** Release into the low-altitude inflow rather than powering directly into the wall. The natural radial inflow carries the perforated shell into the target region at low relative airspeed. Bias the circumferential bands for a shallow chord rather than a closed double-back. At the end of the declared dwell, release the bands to free-spin or neutral-drag; the vortex’s own centrifugal acceleration carries the unit on a tangential path. Deploy recovery only after the declared exit distance is confirmed. This path conserves the propulsion/recovery reserve for the exit kick and satisfies the fail-open rule. Ballistic or tethered entry remains a valid substitution grade.
+
+**Tandem leader-follower overlap.** Two counted kits launched sequentially from the same point satisfy the locked overlap-pass requirement. The leader executes a shallow chord at radius \(R_1\). The follower, delayed by a declared interval and biased to radius \(R_1 + \Delta R\), executes the offset pass in the leader’s wake. Neither unit is required to reverse against the tangential flow. Both units log flight-pattern segments, band-state changes, and injection events as declared points. A single unit that later re-enters on an offset line remains an acceptable alternative.
+
+**Optional phase-locked pulsing.** After a D0 demonstration that synchronized dual-point pulsing outperforms uncoordinated pulsing against a no-injection control, an implementation may enable phase-locked burst or hybrid modes. Frequency is taken from the on-board pressure-fluctuation spectrum during quiet inter-pulse windows. Units are spaced at declared angular intervals along the wall or inflow. Each pulse is a declared point under **[Process-Reward Alignment](PROCESS_REWARD_ALIGNMENT.md)**. The mode remains short-range and internal to the counted kit. It is not a free-space focused sweep, is not claimed to match the vortex’s kinetic energy, and is not claimed to switch a vortex off. A null against the uncoordinated control disables the mode for that campaign without invalidating the article.
+
+**High-slip orientation.** Passive wake generation is concentrated in the first ~10 s of high relative airspeed. Longer co-moving drift is not required for passive turbulence extraction. Active emitters remain available for residual coherence after spin-up. Dwell remains inside the 30–180 s band; shorter high-slip chords are permitted when the implementation logs them as declared segments.
 
 Full bibliographic details for the cited laboratory and numerical studies live in the open literature.
 
@@ -295,7 +304,7 @@ These are orientation bands. Implementations publish their qualified envelopes.
 Grid or emitter coupons, and reference-airframe band coupons, in a laboratory air-tornado or vortex generator. Measure local deceleration or coherence reduction against a no-injection control. Publish pore-Re or emitter duty and band-release behavior. Fail if no measurable difference appears inside the orientation band. Instrumentation minima apply.
 
 ### D1 — Instrumented intercept
-One hardened injector against a real compact vortex (or a well-characterized dust-devil / fire-whirl analog) with co-verified external radar or mesonet. Prerequisite: Stormcrashers A1 (or equivalent co-verified external wake) closed. A mobile radar- or mesonet-characterized vortex whose external baseline is time-synced and logged before injection enable satisfies the equivalent-wake clause. Success: logged injection events, flight-pattern segments, band-state changes, declared points, and a measurable coherence metric inside the D0 band, or an explicit null. Recovery demonstrated. No permanent debris left in the path. Safety envelopes and sequence observed.
+One hardened injector against a real compact vortex (or a well-characterized dust-devil / fire-whirl analog) with co-verified external radar or mesonet. Prerequisite: Stormcrashers A1 (or equivalent co-verified external wake) closed. A mobile radar- or mesonet-characterized vortex whose external baseline is time-synced and logged before injection enable satisfies the equivalent-wake clause. Success: logged injection events, flight-pattern segments, band-state changes, declared points, and a measurable coherence metric inside the D0 band, or an explicit null. A tandem leader-follower pair may satisfy the overlap-pass requirement. Recovery demonstrated. No permanent debris left in the path. Safety envelopes and sequence observed.
 
 Only after D1 does anyone discuss an array, a multi-unit formation, or a rainband application.
 
@@ -364,8 +373,9 @@ A builder may substitute airframe material, shell shape, emitter type, or sensor
 - Explosive or disintegration methods
 - Unlogged injection or unlogged flight segment counted as success
 - An injector that becomes a permanent obstacle on loss of link
+- Free-space focused sweeps at long range, including any resonant or phase-locked mode that leaves the counted kit or claims to weave vertices into a focused sweep
+- Energy-matching claims that treat the injector’s kilojoule-scale release as comparable to the wall’s megawatt-to-gigawatt kinetic energy
 - Performance bands detached from D0/D1
-- A free-space focused sweep claimed at long range
 - Hover station-keeping as the primary pattern
 - Injection enable before parachute armed or before parent external wake confirmed
 - Multi-unit cross-lines treated as load-bearing under differential shear
