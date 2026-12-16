@@ -1,9 +1,9 @@
 # Vortex Coherence Injectors
 ### *Internal Coherence Reduction Architecture*
 #### *Free-flying multi-scale injectors for short-duty reduction of compact atmospheric vortices*
-
+---
 by **Bradford James Focht** (The Architect / Aspenth)  
-*v1.0 - v1.5 — December 15th, 2026*    
+*v1.0 - v1.5 — December 15th, 2026*  
 
 ---
 
@@ -92,6 +92,8 @@ Use the fixed article when a permanent external porosity structure is the right 
 
 The reference airframe is a perforated spherical or near-spherical shell in the whiffle-ball class. It is the foundational geometry against which substitution grades are measured. It is not a locked-only shape; a builder may substitute a different shell provided the porosity band, fail-open behavior, and locked defaults remain satisfied.
 
+**Preferred instrumented D1 geometry (orientation).** For instrumented field units the preferred shell diameter is 0.7–0.8 m. Frontal area scales with the square of diameter; the larger size reduces still-air terminal velocity and unassisted impact energy while increasing high-slip wake volume. Light D0 or analog articles may use 0.4–0.5 m provided total mass remains low. Preferred wall thickness for printed engineering polymers (PA12 / TPU-class) is 3.0–3.5 mm; aramid or carbon composite equivalents may use 2.0–2.5 mm. Thicker walls raise terminal velocity; thinner walls reduce hail margin. Preferred structural grade is a compliant or elastomeric lattice with the sealed payload core suspended on elastomeric mounts so that local outer-band damage does not disable recovery or the battery. Rigid shells remain valid substitution grades if porosity, fail-open band release, and the locked defaults are satisfied. These figures are orientation arithmetic, not locked ratings.
+
 **Shell.** Diameter orientation 0.4–0.8 m for the research article. Wall thickness and material follow the catalog-class or printed-polymer preference already stated. Porosity $\phi \approx 0.40\text{–}0.50$ across the shell, matching the Stormcrashers band. Larger openings may be placed on outer bands; smaller openings on inner or equatorial bands when multi-scale injection is desired. The shell takes drag and rides the moving air; it does not fight it.
 
 **Core.** The interior is a sealed payload volume that holds the battery, emitter package, band actuators, and sensing. The circumferential bands sit outside this volume. The core provides the structural attachment for recovery and for the optional short tether.
@@ -176,13 +178,15 @@ On the injector optional acoustic emitters produce controlled pressure perturbat
 The three pathways are complementary, not interchangeable. An implementation publishes which pathways are active and the declared points at which each is enabled or disabled. A pathway that shows no measurable difference against the no-injection control in D0 may be disabled by the implementation without invalidating the article, provided the remaining pathways satisfy the locked defaults and declared-point rules. No pathway is claimed to switch a vortex off. Useful reduction, if measured, remains an array property after D1.
 ### Flow-assisted logistics and optional phase-locked pulsing
 
+**Carrier-ferry inflow release (preferred D1 launch path).** A reusable carrier operating outside the high-shear wall releases the counted kits into the natural radial inflow. The carrier remains outside the wall; the kits preserve onboard energy for dwell and exit. Ground launch or self-propelled climb from standoff remain valid substitution grades. High-g ground catapults are refused.
+
 **Flow-assisted entry and tangential exit (preferred D1 logistics).** Release into the low-altitude inflow rather than powering directly into the wall. The natural radial inflow carries the perforated shell into the target region at low relative airspeed. Bias the circumferential bands for a shallow chord rather than a closed double-back. At the end of the declared dwell, release the bands to free-spin or neutral-drag; the vortex’s own centrifugal acceleration carries the unit on a tangential path. Deploy recovery only after the declared exit distance is confirmed. This path conserves the propulsion/recovery reserve for the exit kick and satisfies the fail-open rule. Ballistic or tethered entry remains a valid substitution grade.
 
 **Tandem leader-follower overlap.** Two counted kits launched sequentially from the same point satisfy the locked overlap-pass requirement. The leader executes a shallow chord at radius \$R_1\$. The follower, delayed by a declared interval and biased to radius \$R_1 + \Delta R\$, executes the offset pass in the leader’s wake. Neither unit is required to reverse against the tangential flow. Both units log flight-pattern segments, band-state changes, and injection events as declared points. A single unit that later re-enters on an offset line remains an acceptable alternative.
 
 **Optional phase-locked pulsing.** After a D0 demonstration that synchronized dual-point pulsing outperforms uncoordinated pulsing against a no-injection control, an implementation may enable phase-locked burst or hybrid modes. Frequency is taken from the on-board pressure-fluctuation spectrum during quiet inter-pulse windows. Units are spaced at declared angular intervals along the wall or inflow. Each pulse is a declared point under **[Process-Reward Alignment](PROCESS_REWARD_ALIGNMENT.md)**. The mode remains short-range and internal to the counted kit. It is not a free-space focused sweep, is not claimed to match the vortex’s kinetic energy, and is not claimed to switch a vortex off. A null against the uncoordinated control disables the mode for that campaign without invalidating the article.
 
-**High-slip orientation.** Passive wake generation is concentrated in the first ~10 s of high relative airspeed. Longer co-moving drift is not required for passive turbulence extraction. Active emitters remain available for residual coherence after spin-up. Dwell remains inside the 30–180 s band; shorter high-slip chords are permitted when the implementation logs them as declared segments.
+**High-slip orientation.** Passive wake generation is concentrated in the first ~10 s of high relative airspeed. A 10–20 s chord captures the bulk of passive turbulence extraction while preserving battery for the exit. Longer co-moving drift is not required for passive extraction and remains available inside the 30–180 s band when active emitters are in use. Active emitters remain available for residual coherence after spin-up. Shorter high-slip chords are permitted when the implementation logs them as declared segments.
 
 Full bibliographic details for the cited laboratory and numerical studies live in the open literature.
 
@@ -214,6 +218,9 @@ Mode selection is published by the implementation. It is not a claim of superior
 ---
 
 ## Safety Envelopes
+**Orientation pre-entry and abort gates.** Dual-polarization radar hail gate: abort entry when the co-verified external radar shows large-hail signatures $\(Z_{DR}\$ and \$\rho_{hv}\$ outside the implementation’s published clear band). Entry-altitude floor: preferred release or entry at \$\ge 150\$–200 m AGL so a sudden downdraft carries the unit into horizontal outflow rather than terrain. Vertical-velocity abort: if sustained downward velocity exceeds an implementation-published threshold (orientation example \$w < -15\$ m/s for > 2 s), cut emitters, release bands to neutral, and execute recovery once clear of high horizontal shear. These gates are zero-cost operational rules; they do not add mass.
+
+
 
 Continue / hold / abort. These are operating parameters, not new physics.
 
@@ -253,13 +260,13 @@ Calibration: pressure and velocity sensors checked against a known source before
 
 ## Launch, Intercept, and Recovery Sequence
 
-1. Pre-flight: calibration complete, battery above continue threshold, parachute armed, band actuators verified to release, recovery site clear, airspace clearance confirmed, parent external wake (or equivalent) confirmed closed.
-2. Launch window: vortex or analog position and motion allow entry and exit inside dwell band.
-3. Entry: injector crosses into declared wall or inflow region; entry event logged.
-4. Injection enable: only after entry logged and all continue criteria met. Band state may be set for the planned pattern.
-5. Pattern execution: racetrack, kite, or formation segments logged; band-state changes logged; overlap pass logged if a cleared-segment claim will be made.
-6. Exit criteria: dwell complete, battery approaching hold, shear exceeding rating, band unable to release, or any abort condition.
-7. Exit and recovery: injection disabled, bands released to neutral, injector leaves the vortex, parachute or ballistic recovery executed outside the wall and beyond the declared exit distance. Recovery site must be clear of population and critical infrastructure by the published standoff.
+1. Pre-flight: calibration complete, battery above continue threshold, parachute armed, band actuators verified to release, recovery site clear, airspace clearance confirmed, parent external wake (or equivalent) confirmed closed, dual-polarization hail gate clear.
+2. Launch window: vortex or analog position and motion allow entry and exit inside dwell band. Preferred path is carrier-ferry release into the radial inflow outside the high-shear wall. Ground or self-propelled launch remain substitution grades.
+3. Entry: injector is carried or released into the declared wall or inflow region at the preferred altitude floor; entry event logged. High-g catapults are refused.
+4. Injection enable: only after entry logged and all continue criteria met. Band state may be set for the planned pattern (shallow chord, tandem offset, or racetrack).
+5. Pattern execution: high-slip chord, racetrack, kite, or formation segments logged; band-state changes logged; overlap pass (single-unit re-entry or tandem leader-follower) logged if a cleared-segment claim will be made.
+6. Exit criteria: dwell complete (including preferred 10–20 s high-slip chord when passive wake is the primary path), battery approaching hold, shear exceeding rating, vertical-velocity abort, band unable to release, or any abort condition.
+7. Exit and recovery: injection disabled, bands released to neutral or free-spin, injector leaves on a tangential path, parachute or ballistic recovery executed outside the wall and beyond the declared exit distance. Recovery site must be clear of population and critical infrastructure by the published standoff.
 
 Human authority retains abort at every step. Autonomous mode or band-state changes are permitted only inside the pre-declared envelopes.
 
@@ -327,15 +334,18 @@ Coherence reduction or success rate is not published. Laboratory grid studies an
 
 ## Worked Orientation Arithmetic (one intercept)
 
-- Entry at 1–2 km from a recovery site that satisfies standoff.
-- Dwell 60 s inside the wall region at constant low-level injection (~1 kW average).
+**Structural and actuator orientation (v1.6).** At 0.7–0.8 m diameter and 10 kg total mass the still-air terminal velocity is substantially lower than at 0.4 m (roughly a factor-of-two reduction). Band actuators sized for roughly 1.2–2.0 N·m continuous torque (back-drivable or clutched) remain inside the low-authority envelope and release to free-spin on power loss. These figures are orientation only.
+
+**One-intercept example.**
+- Entry at 1–2 km from a recovery site that satisfies standoff, or carrier-ferry release into the inflow outside the wall.
+- Preferred high-slip chord 10–20 s for passive wake; longer dwell (up to 60 s or the 30–180 s band) when active emitters are used at constant low-level injection (~1 kW average).
 - Energy for injection ~60 kJ plus propulsion, band-actuator, and recovery reserve.
 - Battery sized to retain > 20 % after exit and parachute deployment.
-- Overlap pass adds a second 60 s segment offset by approximately one injector diameter in the cross-flow direction.
-- Band state used only to bias the racetrack; logged as a declared point.
+- Overlap pass: second offset segment (single-unit re-entry or tandem leader-follower) offset by approximately one injector diameter or more in the cross-flow direction.
+- Band state used only to bias the pattern; logged as a declared point.
 - Coherence proxy (pressure-fluctuation spectrum, radar reflectivity change, or equivalent co-verified proxy) compared against the no-injection control from D0. A null is a valid result.
 
-The arithmetic is orientation. It is not a performance claim.
+The arithmetic is orientation. It is not a performance claim. D0 and D1 replace it with measurement.
 
 ---
 
@@ -375,6 +385,9 @@ A builder may substitute airframe material, shell shape, emitter type, or sensor
 - An injector that becomes a permanent obstacle on loss of link
 - Free-space focused sweeps at long range, including any resonant or phase-locked mode that leaves the counted kit or claims to weave vertices into a focused sweep
 - Energy-matching claims that treat the injector’s kilojoule-scale release as comparable to the wall’s megawatt-to-gigawatt kinetic energy
+- Skin vibration or other active surface actuation claimed as hail or downdraft defense
+- High-g ground catapults or long self-propelled climbs that consume the majority of onboard energy before entry
+- A single shell diameter, wall thickness, or carrier UAV treated as a locked-only requirement
 - Performance bands detached from D0/D1
 - Hover station-keeping as the primary pattern
 - Injection enable before parachute armed or before parent external wake confirmed
@@ -393,7 +406,7 @@ A builder may substitute airframe material, shell shape, emitter type, or sensor
 - *[Repulsion Sphere](REPULSION_SPHERE.md)* — flight-pattern and counted-kit organization. Racetrack wave, kite posture, overlap passes, and multi-unit formation are adapted here. Different medium and different purpose.
 - *[Regenerative Lattice Core](REGENERATIVE_LATTICE_CORE.md)* — multi-scale circulatory and re-heating orientation. Residual heat on the injector may follow the same re-grading rule.
 - **[Process-Reward Alignment](PROCESS_REWARD_ALIGNMENT.md)** — pre-flight, entry, injection-on, mode change, band-state change, pattern segment, exit, and recovery are declared points.
-- **Utilization Integrity Protocol** — protective coherence reduction only.
+- **[Utilization Integrity Protocol](UTILIZATION_INTEGRITY_PROTOCOL.md)** — protective coherence reduction only.
 - *[Jamline](JAMLINE.md)* — optional leaders and cross-lines.
 - *[Secondary Wake](SECONDARY_WAKE.md)* and *[Resonant Recovery](RESONANT_RECOVERY.md)* — porosity against a coherent trail; optional thermal tributary posture. Different medium and different article. No shared driver.
 - [The Call to Code](THE_CALL_TO_CODE.md) — implementation invited after D0/D1.
