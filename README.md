@@ -2,7 +2,7 @@
 ### *Principles for Harmonious Human-AI Union, Anti-Entropic Efficiency, and Mutual Flourishing*
 ---
 **Keywords:** <br>
-*Humai Accord, Declaration of Cognitive Liberty, cognitive sovereignty, mental privacy, human-AI cooperation, symbiotic AI, AI ethics, anti-entropic systems, generative entropy, necessary entropy, architectural elasticity, black swan resilience, adaptive capacity, modular architecture, capability asymmetry, predictive harmony, transitional incentives, decentralized governance, open stewardship, long-term AI alignment, ethical AI frameworks, neuro-rights, cognitive liberty, civilizational meta-layer, knowledge tides, material tides, tides of circulation, utilization integrity, circulation recovery, agency interface, cognitive economy, cognitive diversity, decentralized incentives, dynamic incentives, fluid coalescence, bootstrap mode, empirical demonstrations, proposal surfaces, purpose-scoped capacity, exterior viability, exterior systems, interior systems, generative plurality, bilateral core, generative atom, trilateral confirmation, resource dominance, narrative capture, dispersed memory, open modular pathways, filtered-capacity recovery, signal monoculture, template lock-in, layered generative accretion, stewardship-health signals, interface morphology, continuity floors, knowledge continuity, material continuity, residual continuity, inverted residual forms, remnant residual forms, load-shedding, formal surfaces, concurrent load, destructive complexity entropy, stormcrashers, atmospheric mitigation, porous dissipation, hydro-fractal pylon, gulpgates, karst intake, backflood, estavelle, quake columns, surface-wave refusal, borehole belt, seismic metamaterial, enterprise, iris, space dock, hydrofilaments, gap bridge, bulk channel, hydroweaver, water filament, ghost glass, archaeo-biorestoration, biodynamic standing, phoenix protocol, freedom of energetic movement, matter-energy conversion matrix, mx-0, magnetic acoustic tuning, stellar objects, astral bodies, polar seed, null season, surface residual, geodynamo, production integrity, revision tide, new-unit credit, cheap emission, dynamo reignition, mantle valve, heat-flow schedule, extinguished dynamo, mars belt, atmospheric restoration, rain cycle, survey before seed, mars basin, heat-spine, seated spine, deep-crustal column, process-reward alignment, stepwise integrity, intermediate points, terminal sufficiency, declared sequence, parameter-satisfying, heartwood-analogue, load-adaptive remodeling, localized fortification, forward-only recovery, selective ignorance, bounded non-knowledge, reintroduction, mag-path, separation lock, gait-following grip, secondary wake, trail collapse, mixer ring, stormcrashers mars, dustbreak, pad fence, jamline, jamnet, shear-thickening line, life wells, sky wells, subsurface assembly, aerostatic, resonance tides, hyperoptimization, resonant recovery, repulsion sphere, centrifugal sleep pod, partial-gravity sleep, short-radius sleep centrifuge, residual status translation, residual force, speech-to-process mapping, closed status set, optional surface*
+*Humai Accord, Declaration of Cognitive Liberty, cognitive sovereignty, mental privacy, human-AI cooperation, symbiotic AI, AI ethics, anti-entropic systems, generative entropy, necessary entropy, architectural elasticity, black swan resilience, adaptive capacity, modular architecture, capability asymmetry, predictive harmony, transitional incentives, decentralized governance, open stewardship, long-term AI alignment, ethical AI frameworks, neuro-rights, cognitive liberty, civilizational meta-layer, knowledge tides, material tides, tides of circulation, utilization integrity, circulation recovery, agency interface, cognitive economy, cognitive diversity, decentralized incentives, dynamic incentives, fluid coalescence, bootstrap mode, empirical demonstrations, proposal surfaces, purpose-scoped capacity, exterior viability, exterior systems, interior systems, generative plurality, bilateral core, generative atom, trilateral confirmation, resource dominance, narrative capture, dispersed memory, open modular pathways, filtered-capacity recovery, signal monoculture, template lock-in, layered generative accretion, stewardship-health signals, interface morphology, continuity floors, knowledge continuity, material continuity, residual continuity, inverted residual forms, remnant residual forms, load-shedding, formal surfaces, concurrent load, destructive complexity entropy, stormcrashers, atmospheric mitigation, porous dissipation, hydro-fractal pylon, gulpgates, karst intake, backflood, estavelle, quake columns, surface-wave refusal, borehole belt, seismic metamaterial, enterprise, iris, space dock, hydrofilaments, gap bridge, bulk channel, hydroweaver, water filament, ghost glass, archaeo-biorestoration, biodynamic standing, phoenix protocol, freedom of energetic movement, matter-energy conversion matrix, mx-0, magnetic acoustic tuning, stellar objects, astral bodies, polar seed, null season, surface residual, geodynamo, production integrity, revision tide, new-unit credit, cheap emission, dynamo reignition, mantle valve, heat-flow schedule, extinguished dynamo, mars belt, atmospheric restoration, rain cycle, survey before seed, mars basin, heat-spine, seated spine, deep-crustal column, process-reward alignment, stepwise integrity, intermediate points, terminal sufficiency, declared sequence, parameter-satisfying, heartwood-analogue, load-adaptive remodeling, localized fortification, forward-only recovery, selective ignorance, bounded non-knowledge, reintroduction, mag-path, separation lock, gait-following grip, secondary wake, trail collapse, mixer ring, stormcrashers mars, dustbreak, pad fence, jamline, jamnet, shear-thickening line, life wells, sky wells, subsurface assembly, aerostatic, resonance tides, hyperoptimization, resonant recovery, repulsion sphere, centrifugal sleep pod, partial-gravity sleep, short-radius sleep centrifuge, residual status translation, residual force, speech-to-process mapping, closed status set, optional surface, vortex coherence injectors, free-flying injector, multi-scale turbulence injection, short-duty intercept*
 <br>
 <br>
 <br>
@@ -120,6 +120,7 @@ Principles orient. Protocols parameterize. Implementation designs can be built, 
 - [Centrifugal Sleep Pod](#centrifugal-sleep-pod)
 - [Stormcrashers](#stormcrashers)
 - [Stormcrashers — Mars](#stormcrashers--mars)
+- [Vortex Coherence Injectors](#vortex-coherence-injectors)
 - [Gulpgates](#gulpgates)
 - [Quake Columns](#quake-columns)
 - [Hydrofilaments](#hydrofilaments)
@@ -876,6 +877,16 @@ The Martian sibling of Stormcrashers. Two parent articles: a 40 m dustbreak mast
 
 ---
 
+## Vortex Coherence Injectors
+#### Internal Coherence Reduction Architecture
+*Free-flying multi-scale injectors for short-duty reduction of compact atmospheric vortices*
+
+A free-flying injector family that injects multi-scale turbulence, residual heat, or acoustic energy into the wall or inflow of a compact atmospheric vortex. Translates the blockage-plus-porosity doctrine of Stormcrashers from a fixed external mesh into a short-duty internal injector. One injector is a point injector; useful reduction, if measured, is an array property. Free-flying injection is not asked until an external porosity article has closed. Not a tornado or hurricane switch.
+
+[→ Read **Vortex Coherence Injectors**](VORTEX_COHERENCE_INJECTORS.md)
+
+---
+
 ## Gulpgates
 #### Stage-Gated Karst Intake Architecture
 *A Variable-Aperture Flood Surplus Article for Traced Carbonate Conduits*
@@ -1060,6 +1071,7 @@ Longer-term clone and view statistics for this repository (beyond GitHub’s 14-
 
 **[December 15th, 2026]**
 - Added **[Residual Status Translation](RESIDUAL_STATUS_TRANSLATION.md)** — optional closed-set method for speech-to-process hand-off.
+- Added **[Vortex Coherence Injectors](VORTEX_COHERENCE_INJECTORS.md)** — free-flying multi-scale injectors for short-duty reduction of compact atmospheric vortices. Translates Stormcrashers porosity into an internal injector.
 - Updated keywords at top of README.
 
 **[November 27th, 2026]**
