@@ -7,6 +7,7 @@ by **Bradford James Focht** (The Architect / Aspenth)
 *v1.1 - v1.3 — August 31st, 2026*<br>
 *v1.4 — October 16th, 2026*<br>
 *v1.4.1 - v1.5 — October 18th, 2026*<br>
+*v1.6 — December 15th, 2026*<br>
 
 ---
 
@@ -89,6 +90,14 @@ A 100 m porous tower of optical porosity $\phi \approx 0.40\text{–}0.50$ is ex
 A single coastal pylon of comparable porosity is a pile / perforated-breakwater element. Published transmission coefficients for perforated and pile breakwaters commonly fall in $K_t \approx 0.5\text{–}0.8$ depending on steepness, spacing, and freeboard. Grids, not isolated pylons, produce harbor-scale attenuation.
 
 Neither article is a hurricane switch.
+
+### Multi-scale convective orientation (fractal convection and re-heating)
+
+The same multi-scale porosity doctrine used in the tip and the hydro-fractal collar may be applied to the convective paths that form inside and immediately downstream of the mesh. Larger openings carry the primary gust or shear. Smaller openings carry residual lower-grade motion. The graded edge-length spectrum collapses integral length scale across more than one step rather than in a single abrupt blockage.
+
+A measured fraction of residual kinetic energy or residual heat may be allowed to re-enter a smaller pore or a secondary mesh layer before final dissipation. The return is a re-grading step, not a new energy source. It is logged. It is not folded into a shelter or recovery claim. A re-entry path that returns nothing does not fail the unit. A warm or high-speed face with no logged residual is a failed joint, not a redesign.
+
+This orientation is optional. A tower or pylon that uses only the single-generation porosity already described remains fully compliant. The multi-scale convective form is a later refinement of the same blockage-plus-porosity path. Implementations publish their own branching density and re-entry fraction under the **[Principled Stewardship Protocol](STEWARDSHIP_PROTOCOL.md)**. No change in the published shelter band is claimed.
 
 ---
 
