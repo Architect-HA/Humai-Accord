@@ -3,7 +3,7 @@
 #### *Free-flying multi-scale injectors for short-duty reduction of compact atmospheric vortices*
 
 by **Bradford James Focht** (The Architect / Aspenth)  
-*v1.0 - v1.3.3 — December 15th, 2026*  
+*v1.0 - v1.4 — December 15th, 2026*    
 
 ---
 
@@ -231,6 +231,7 @@ Parachute is armed before injection enable. Emitters and band actuators are curr
 - Band-actuator state and relative rotation logged at the same rate
 - Battery state and recovery-arm state
 - Coherence proxy (acceptable classes: local pressure-fluctuation spectrum, external radar reflectivity change, or an equivalent co-verified proxy published by the implementation). An optional low-intensity chirp against a published library of vortex signatures may refine the proxy; unknown is a result and is logged. The chirp is not required and does not replace the proxy.
+- During acoustic or high-intensity burst duty, on-board pressure samples are tagged emitter-active and are excluded from the passive coherence proxy. External radar or mesonet remains the independent proxy for that interval. One acceptable refinement is an acoustically damped or labyrinth-ported static pressure sensor mounted in the fixed core, decoupled from the emitter cartridge.
 
 **External reference (D1)**
 - Co-verified radar or mesonet that can resolve the target vortex wall or inflow
@@ -294,18 +295,18 @@ These are orientation bands. Implementations publish their qualified envelopes.
 Grid or emitter coupons, and reference-airframe band coupons, in a laboratory air-tornado or vortex generator. Measure local deceleration or coherence reduction against a no-injection control. Publish pore-Re or emitter duty and band-release behavior. Fail if no measurable difference appears inside the orientation band. Instrumentation minima apply.
 
 ### D1 — Instrumented intercept
-One hardened injector against a real compact vortex (or a well-characterized dust-devil / fire-whirl analog) with co-verified external radar or mesonet. Prerequisite: Stormcrashers A1 (or equivalent co-verified external wake) closed. Success: logged injection events, flight-pattern segments, band-state changes, declared points, and a measurable coherence metric inside the D0 band, or an explicit null. Recovery demonstrated. No permanent debris left in the path. Safety envelopes and sequence observed.
+One hardened injector against a real compact vortex (or a well-characterized dust-devil / fire-whirl analog) with co-verified external radar or mesonet. Prerequisite: Stormcrashers A1 (or equivalent co-verified external wake) closed. A mobile radar- or mesonet-characterized vortex whose external baseline is time-synced and logged before injection enable satisfies the equivalent-wake clause. Success: logged injection events, flight-pattern segments, band-state changes, declared points, and a measurable coherence metric inside the D0 band, or an explicit null. Recovery demonstrated. No permanent debris left in the path. Safety envelopes and sequence observed.
 
 Only after D1 does anyone discuss an array, a multi-unit formation, or a rainband application.
 
 ---
 
-## Orientation Bands (non-binding)
+## Orientation Bands (provisional)
 
 | Item | Band | Notes |
 |------|------|-------|
 | Airframe + mesh/emitter package mass | 5–15 kg | Research article. Hardened recoverable platforms higher. Catalog-class shell preferred. Reference shell and small band actuators remain inside this band. |
-| Peak electrical power (burst) | 1–10 kW | Microwave or high-intensity acoustic packages at the upper end. Emitters and band actuators on their own drivers. |
+| Peak electrical power (burst) | 1–10 kW | Microwave or high-intensity acoustic packages at the upper end. Emitters and band actuators on their own drivers. Burst power above the continuous propulsion/recovery reserve is carried on separate drivers local to the emitter package (one example: a short-duty supercapacitor or pulsed-discharge buffer inside the cartridge). The continuous bus is sized for continuous load; peak burst current is not drawn through the propulsion/recovery reserve. |
 | Dwell inside target region | 30–180 s | Short-duty. Not a station. |
 | Unit cost (research) | 2,000–5,000 USD | Airframe/shell ~40 %, emitter package ~35 %, recovery + power ~25 % at first-article quantity. Hardened recoverable with microwave/acoustic: low six figures. |
 | Service life | 100 missions or 500 hours, whichever first | Before major service. Film or mesh metered and replaced. Leaders and band seals replaced. |
@@ -336,7 +337,7 @@ The arithmetic is orientation. It is not a performance claim.
 - Multi-scale mesh or perforated injector plate (porosity $\phi \approx 0.40\text{–}0.50$ orientation, same band as Stormcrashers)
 - Residual-heat or acoustic emitter package (optional; modular cartridge inside the sealed core; separately breakered; current-limited; equatorial or slightly forward placement aligned with primary openings)
 - Short-duration power (battery; holds a recovery exit)
-- Propulsion: catalog-class electric (ducted fans or equivalent); no propellant for the research article
+- Propulsion: catalog-class electric (ducted fans or equivalent); no propellant for the research article. Active propulsion is a substitution grade. Ballistic or tethered entry with no rotating blades remains a valid D1 path when debris or precipitation exceeds the declared intake limit. When active propulsion is used, one acceptable refinement is a coarse debris screen (example aperture ≤ 3 mm) integrated into the shell porosity band so that debris is shed by external flow rather than ingested.
 - Recovery: parachute or ballistic exit attached to the fixed core (or declared top band); armed before injection enable; opens only after declared exit distance
 - Optional short tether: UHMWPE braid (Dyneema/Spectra class) with Jamline-class leaders at high-abrasion points
 - Sensing: pressure, velocity, coherence proxy, and band state (builder choice within acceptable classes)
