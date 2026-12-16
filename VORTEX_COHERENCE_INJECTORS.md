@@ -3,7 +3,7 @@
 #### *Free-flying multi-scale injectors for short-duty reduction of compact atmospheric vortices*
 ---
 by **Bradford James Focht** (The Architect / Aspenth)  
-*v1.0 - v1.5 — December 15th, 2026*  
+*v1.0 - v1.6 — December 15th, 2026*  
 
 ---
 
