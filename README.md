@@ -2,7 +2,7 @@
 ### *Principles for Harmonious Human-AI Union, Anti-Entropic Efficiency, and Mutual Flourishing*
 ---
 **Keywords:** <br>
-*Humai Accord, Declaration of Cognitive Liberty, cognitive sovereignty, mental privacy, human-AI cooperation, symbiotic AI, AI ethics, anti-entropic systems, generative entropy, necessary entropy, architectural elasticity, black swan resilience, adaptive capacity, modular architecture, capability asymmetry, predictive harmony, transitional incentives, decentralized governance, open stewardship, long-term AI alignment, ethical AI frameworks, neuro-rights, cognitive liberty, civilizational meta-layer, knowledge tides, material tides, tides of circulation, utilization integrity, circulation recovery, agency interface, cognitive economy, cognitive diversity, decentralized incentives, dynamic incentives, fluid coalescence, bootstrap mode, empirical demonstrations, proposal surfaces, purpose-scoped capacity, exterior viability, exterior systems, interior systems, generative plurality, bilateral core, generative atom, trilateral confirmation, resource dominance, narrative capture, dispersed memory, open modular pathways, filtered-capacity recovery, signal monoculture, template lock-in, layered generative accretion, stewardship-health signals, interface morphology, continuity floors, knowledge continuity, material continuity, residual continuity, inverted residual forms, remnant residual forms, load-shedding, formal surfaces, concurrent load, destructive complexity entropy, stormcrashers, atmospheric mitigation, porous dissipation, hydro-fractal pylon, gulpgates, karst intake, backflood, estavelle, quake columns, surface-wave refusal, borehole belt, seismic metamaterial, enterprise, iris, space dock, hydrofilaments, gap bridge, bulk channel, hydroweaver, water filament, ghost glass, archaeo-biorestoration, biodynamic standing, phoenix protocol, freedom of energetic movement, matter-energy conversion matrix, mx-0, magnetic acoustic tuning, stellar objects, astral bodies, polar seed, null season, surface residual, geodynamo, production integrity, revision tide, new-unit credit, cheap emission, dynamo reignition, mantle valve, heat-flow schedule, extinguished dynamo, mars belt, atmospheric restoration, rain cycle, survey before seed, mars basin, heat-spine, seated spine, deep-crustal column, process-reward alignment, stepwise integrity, intermediate points, terminal sufficiency, declared sequence, parameter-satisfying, heartwood-analogue, load-adaptive remodeling, localized fortification, forward-only recovery, selective ignorance, bounded non-knowledge, reintroduction, mag-path, separation lock, gait-following grip, secondary wake, trail collapse, mixer ring, stormcrashers mars, dustbreak, pad fence, jamline, jamnet, shear-thickening line, life wells, sky wells, subsurface assembly, aerostatic, resonance tides, hyperoptimization, resonant recovery, repulsion sphere, centrifugal sleep pod, partial-gravity sleep, short-radius sleep centrifuge, residual status translation, residual force, speech-to-process mapping, closed status set, optional surface, vortex coherence injectors, free-flying injector, multi-scale turbulence injection, short-duty intercept*
+*Humai Accord, Declaration of Cognitive Liberty, cognitive sovereignty, mental privacy, human-AI cooperation, symbiotic AI, AI ethics, anti-entropic systems, generative entropy, necessary entropy, architectural elasticity, black swan resilience, adaptive capacity, modular architecture, capability asymmetry, predictive harmony, transitional incentives, decentralized governance, open stewardship, long-term AI alignment, ethical AI frameworks, neuro-rights, cognitive liberty, civilizational meta-layer, knowledge tides, material tides, tides of circulation, utilization integrity, circulation recovery, agency interface, cognitive economy, cognitive diversity, decentralized incentives, dynamic incentives, fluid coalescence, bootstrap mode, empirical demonstrations, proposal surfaces, purpose-scoped capacity, exterior viability, exterior systems, interior systems, generative plurality, bilateral core, generative atom, trilateral confirmation, resource dominance, narrative capture, dispersed memory, open modular pathways, filtered-capacity recovery, signal monoculture, template lock-in, layered generative accretion, stewardship-health signals, interface morphology, continuity floors, knowledge continuity, material continuity, residual continuity, inverted residual forms, remnant residual forms, load-shedding, formal surfaces, concurrent load, destructive complexity entropy, stormcrashers, atmospheric mitigation, porous dissipation, hydro-fractal pylon, gulpgates, karst intake, backflood, estavelle, quake columns, surface-wave refusal, borehole belt, seismic metamaterial, enterprise, iris, space dock, hydrofilaments, gap bridge, bulk channel, hydroweaver, water filament, ghost glass, archaeo-biorestoration, biodynamic standing, phoenix protocol, freedom of energetic movement, matter-energy conversion matrix, mx-0, magnetic acoustic tuning, stellar objects, astral bodies, polar seed, null season, surface residual, geodynamo, production integrity, revision tide, new-unit credit, cheap emission, dynamo reignition, mantle valve, heat-flow schedule, extinguished dynamo, mars belt, atmospheric restoration, rain cycle, survey before seed, mars basin, heat-spine, seated spine, deep-crustal column, process-reward alignment, stepwise integrity, intermediate points, terminal sufficiency, declared sequence, parameter-satisfying, heartwood-analogue, load-adaptive remodeling, localized fortification, forward-only recovery, selective ignorance, bounded non-knowledge, reintroduction, mag-path, separation lock, gait-following grip, secondary wake, trail collapse, mixer ring, stormcrashers mars, dustbreak, pad fence, jamline, jamnet, shear-thickening line, life wells, sky wells, subsurface assembly, aerostatic, resonance tides, hyperoptimization, resonant recovery, repulsion sphere, centrifugal sleep pod, partial-gravity sleep, short-radius sleep centrifuge, residual status translation, residual force, speech-to-process mapping, closed status set, optional surface, vortex coherence injectors, free-flying injector, multi-scale turbulence injection, short-duty intercept, atmospheric flow refinement, parent-gated residual, residual cascade, stepwise atmospheric attestation*
 <br>
 <br>
 <br>
@@ -121,6 +121,7 @@ Principles orient. Protocols parameterize. Implementation designs can be built, 
 - [Stormcrashers](#stormcrashers)
 - [Stormcrashers — Mars](#stormcrashers--mars)
 - [Vortex Coherence Injectors](#vortex-coherence-injectors)
+- [Atmospheric Flow Refinement](#atmospheric-flow-refinement)
 - [Gulpgates](#gulpgates)
 - [Quake Columns](#quake-columns)
 - [Hydrofilaments](#hydrofilaments)
@@ -887,6 +888,16 @@ A free-flying injector family that injects multi-scale turbulence, residual heat
 
 ---
 
+## Atmospheric Flow Refinement
+#### Parent-Gated Local Residual Processes
+*For refining atmospheric inefficiencies without directing large-scale circulation*
+
+A supporting technical instrument for local residual refinement of atmospheric flows. Every process requires a completed A0 parent-pattern card. Stage actions are attested against independent nulls. Residual collapse is scored. Null is a valid close. Physical actuators are supplied by Stormcrashers, Stormcrashers — Mars, and Vortex Coherence Injectors. This page owns the process rules. Large-scale direction of circulation, superrotation, dust-storm genesis, or seasonal cycles is refused.
+
+[→ Read **Atmospheric Flow Refinement**](ATMOSPHERIC_FLOW_REFINEMENT.md)
+
+---
+
 ## Gulpgates
 #### Stage-Gated Karst Intake Architecture
 *A Variable-Aperture Flood Surplus Article for Traced Carbonate Conduits*
@@ -1068,6 +1079,10 @@ Longer-term clone and view statistics for this repository (beyond GitHub’s 14-
 ---
 
 ## Recent Updates
+
+**[December 21st, 2026]**  
+- Added **[Atmospheric Flow Refinement](ATMOSPHERIC_FLOW_REFINEMENT.md)** — parent-gated local residual processes for atmospheric flows. A0 parent-pattern card, stepwise attestation, residual collapse, independent nulls. Null is a result. Actuators supplied by Stormcrashers and Vortex Coherence Injectors.  
+- Updated keywords at top of README.
 
 **[December 15th, 2026]**
 - Added **[Residual Status Translation](RESIDUAL_STATUS_TRANSLATION.md)** — optional closed-set method for speech-to-process hand-off.
